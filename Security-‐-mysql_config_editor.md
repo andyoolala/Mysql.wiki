@@ -18,7 +18,7 @@ $>mysql_config_editor set
 Enter password:
 ```
 
-## login Mysql with no password prompt
+## login with no password prompt
 
 ```bash
 $> mysql --login-path='andyroot'
